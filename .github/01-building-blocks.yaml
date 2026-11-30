@@ -1,0 +1,25 @@
+name: 01 - Building Blocks
+on: push
+workflow_dispatch:
+
+jobs:
+  first-job:
+    name: "My First Job"
+    run-on: ubuntu-latest
+    steps:
+      - name: "My-first-jobs"
+        run: echo "Say hello"
+      - name : "My-second-Job"
+        run : echo "Hello, World!"
+  
+  my-second-job:
+    name: "2nd-job"
+    run-on: ubuntu-latest
+    steps:
+      - name : "2nd Jobs"
+        run : echo "Welcome My devops"
+      - name: "2nd time Job"
+        run: echo "Good Day"
+
+  
+
