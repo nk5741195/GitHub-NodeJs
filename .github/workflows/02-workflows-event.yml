@@ -1,6 +1,13 @@
 name: Event
 
-on: push
+on:
+   push:
+   pull_request:
+   schedule:
+        - cron: '*/3 * * * *'
+
+#    Manual workflow define
+   workflow_dispatch:
 
 
 jobs:
