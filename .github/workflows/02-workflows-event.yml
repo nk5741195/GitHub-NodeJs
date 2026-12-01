@@ -1,17 +1,15 @@
 name: 02-workflows-event
 
 on:
-   push:
-   pull_request:
-   schedule:
-        - cron: '*/3 * * * *'
-#    Manual workflow define
-   workflow_dispatch:
-
+  push:
+  pull_request:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
 
 jobs:
-    my-event:
-        runs-on: ubuntu-latest
-        steps:
-            - name: Trigger Show
-              run: echo "I have run the pipeline base on ${{github.event_name}}"
+  my-event:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Show
+        run: echo "I have run the pipeline based on ${{ github.event_name }}"
