@@ -1,11 +1,10 @@
-name: Event
+name: 02-workflows-event
 
 on:
    push:
    pull_request:
    schedule:
         - cron: '*/3 * * * *'
-
 #    Manual workflow define
    workflow_dispatch:
 
