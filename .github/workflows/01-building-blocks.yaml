@@ -12,9 +12,9 @@ jobs:
   say-goobye:
     runs-on: ubuntu-latest
     steps:
-      - name: Job fail
+      - name: Job Success
         run: |
-          echo "I am fail this job"
-          exit 1
+          echo "I am Successfully run  this job"
+          exit 0
       - name: say good bye
         run: echo "Say Good-Bye"
