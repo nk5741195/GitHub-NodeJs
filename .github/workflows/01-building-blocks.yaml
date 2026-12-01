@@ -1,27 +1,20 @@
+name: 01-Buildin Blocks
 
-name: 01 - Building Blocks
-
-on:
-  push:
-  workflow_dispatch:
+on: push
 
 jobs:
-  first-job:
-    name: "My First Job"
+  echo-hello:
     runs-on: ubuntu-latest
     steps:
-      - name: "My-first-jobs"
-        run: echo "Say hello"
-
-      - name: "My-second-Job"
-        run: echo "Hello, World!"
-
-  my-second-job:
-    name: "2nd-job"
+      - name: say-hello
+        run: echo "Welcome to GitHub Action"
+  
+  say-goobye:
     runs-on: ubuntu-latest
     steps:
-      - name: "2nd Jobs"
-        run: echo "Welcome My devops"
-
-      - name: "2nd time Job"
-        run: echo "Good Day"
+      - name: Job fail
+        run: |
+          echo "I am fail this job"
+          exit 1
+      - name: say good bye
+        run: echo "Say Good-Bye"
