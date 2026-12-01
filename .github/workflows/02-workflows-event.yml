@@ -1,0 +1,11 @@
+name: Event
+
+on: push
+
+
+jobs:
+    my-event:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Trigger Show
+              run: echo "I have run the pipeline base on ${{github.event_name}}"
