@@ -20,6 +20,7 @@ jobs:
         runs-on: windows-latest
         steps:
             - name: Show OS
+              shell: bash   
               run: | 
                echo "This job is running on a Windows runner."
                echo "The RUNNER OS : $RUNNER_OS"
@@ -28,6 +29,7 @@ jobs:
         runs-on: macos-latest
         steps:
             - name: Show Os
+              shell: bash
               run: |
                echo "This job is running on a MacOS runner."
                echo "The RUNNER OS : $RUNNER_OS"
